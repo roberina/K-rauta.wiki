@@ -26,6 +26,7 @@ Product range:
 # Furniture
 # Tools
 # Toys
+# Sport, Free Time, Clothing
 # 
 
 
